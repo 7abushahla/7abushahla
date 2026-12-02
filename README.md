@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0f1f,50:1a3cbd,100:2d5af6&text=Hamza%20Abushahla&fontColor=eef3ff&fontSize=58&fontAlignY=36&desc=Deep%20learning%20under%20hard%20latency%2C%20memory%20and%20power%20budgets&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hamza Abushahla" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0a0f1f,50:1a3cbd,100:2d5af6&text=Hamza%20Ahmed%20Abushahla&fontColor=eef3ff&fontSize=58&fontAlignY=36&desc=Deep%20learning%20under%20hard%20latency%2C%20memory%2C%20and%20power%20budgets&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Hamza Ahmed Abushahla" />
 
 <a href="https://7abushahla.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&duration=3200&pause=900&color=2D5AF6&center=true&vCenter=true&width=640&lines=Quantization+for+microcontrollers;Onboard+vision+for+UAV+autonomy;Sub-millisecond%2C+microjoule+edge+inference;ANN-to-SNN+conversion+for+neuromorphic+hardware" alt="Research areas" />
