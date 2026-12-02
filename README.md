@@ -92,7 +92,7 @@ I build deep learning systems that run in real time on edge devices and **microc
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MAX78002-1a3cbd?style=flat-square" />
+  <img src="https://img.shields.io/badge/MAX78002-1a3cbd?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMSAxaDIydjIySDF6IE02IDV2MTRsMTItN3oiLz48L3N2Zz4=" />
   <img src="https://img.shields.io/badge/Sony%20Spresense-1a3cbd?style=flat-square&logo=sony&logoColor=white" />
   <img src="https://img.shields.io/badge/Raspberry%20Pi%205-1a3cbd?style=flat-square&logo=raspberrypi&logoColor=white" />
   <img src="https://img.shields.io/badge/Hailo--8-1a3cbd?style=flat-square" />
