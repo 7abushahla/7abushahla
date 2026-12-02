@@ -20,7 +20,7 @@
 
 ### ⚡ About me
 
-I build and optimize deep learning systems for real-time deployment on edge devices, embedded platforms and **microcontrollers**, with a focus on **quantization** and **hardware-aware optimization** under tight latency, memory and power budgets. My current research brings this to **neuromorphic computing**, making spiking neural networks fast and efficient on neuromorphic hardware.
+I build deep learning systems that run in real time on edge devices and **microcontrollers**, with a focus on **quantization** and **hardware-aware optimization** under tight memory and power budgets. My current research brings this to **neuromorphic computing**, making spiking neural networks fast and efficient on neuromorphic hardware.
 
 - 🤖 Embedded Machine Learning Engineer at **[Kumrah AI](https://kumrah.ai)**, building edge-AI computer vision for demanding industries including autonomous systems, aerospace, and guidance
 - 🏛️ Visiting Researcher at the **Advanced Research and Innovation Center (ARIC)**, Khalifa University, working on quantization-centric ANN-to-SNN conversion for low-latency inference on neuromorphic hardware
