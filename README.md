@@ -36,7 +36,7 @@ I build deep learning systems that run in real time on edge devices and **microc
 <td width="50%" valign="top">
 
 #### 🚁 [Onboard Vision Guidance for UAV Autonomy](https://7abushahla.github.io/work/)
-**Kumrah AI · Drone Leaf, ongoing.** Real-time detection and tracking models integrated with the hardware, running on a **Raspberry Pi 5** with a **Hailo-8** accelerator and closing the loop to the flight controller. Quantization and hardware-aware optimization keep it within the airframe's latency, memory and power budget.
+**Kumrah AI · Drone Leaf, ongoing.** Real-time detection and tracking models integrated with the hardware, running on a **Raspberry Pi 5** with a **Hailo-8** accelerator and closing the loop to the flight controller. **90+ FPS** on **1080p** video, at most **11.1 ms** per frame, with **98% / 99%** accuracy.
 
 [Project page](https://7abushahla.github.io/work/)
 
